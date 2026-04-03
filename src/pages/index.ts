@@ -1,0 +1,10 @@
+export { default as OverviewPage } from './Overview';
+export { default as AnalyticsPage } from './Analytics';
+export { default as CustomersPage } from './Customers';
+export { default as TransactionsPage } from './Transactions';
+export { default as ProductsPage } from './Products';
+export { default as InvoicesPage } from './Invoices';
+export { default as CalendarPage } from './Calendar';
+export { default as SettingsPage } from './Settings';
+export { default as LoginPage } from './Login';
+export { default as RegisterPage } from './Register';
