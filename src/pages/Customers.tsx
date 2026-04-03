@@ -1,6 +1,6 @@
-import { Search, Plus, Trash } from 'lucide-react';
+import { Plus, Trash } from 'lucide-react';
 import { useState, useMemo } from 'react';
-import { Modal, Button, Badge, Input, Select, Table, Avatar, Pagination } from 'digidaw-brutalist-ui';
+import { Modal, Button, Badge, Input, Select, Table, Avatar } from 'digidaw-brutalist-ui';
 
 // ── Types ──────────────────────────────────────────
 export interface Customer {
