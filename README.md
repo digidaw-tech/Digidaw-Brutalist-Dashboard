@@ -1,73 +1,70 @@
-# React + TypeScript + Vite
+# ⚡️ Digidaw Brutalist Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-performance, premium Admin Dashboard built with **React**, **TypeScript**, **Tailwind CSS**, and the powerful [**digidaw-brutalist-ui**](https://www.npmjs.com/package/digidaw-brutalist-ui) library.
 
-Currently, two official plugins are available:
+![Dashboard Preview](image.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- **Neo-Brutalist Design System**: High-contrast, bold aesthetics following the Digidaw design philosophy.
+- **Library Native**: 100% integration with `digidaw-brutalist-ui` for consistent UI/UX.
+- **Fully Responsive**: Optimized for Mobile, Tablet, and Desktop views.
+- **Dark Mode Support**: Built-in theme switching system powered by `ThemeProvider`.
+- **Pre-built Pages**:
+  - 📊 **Overview**: Dynamic metrics and activity feeds.
+  - 📈 **Analytics**: Interactive charts using library-native components.
+  - 👥 **Customers**: Complete customer management with pagination.
+  - 🛍️ **Products & Invoices**: Styled list and detail views.
+  - 🔐 **Authentication**: Modern, bold Login and Register templates.
+  - ⚙️ **Settings**: Unified theme and account management.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend**: React 19 + Vite
+- **Language**: TypeScript (Strict Mode)
+- **Styling**: Tailwind CSS + Digidaw Brutalist UI
+- **Icons**: Lucide React
+- **Animations**: Framer Motion (via UI Library)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📦 Getting Started
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1. Clone the repository
+```bash
+git clone git@github.com:digidaw-tech/Digidaw-Brutalist-Dashboard.git
+cd Digidaw-Brutalist-Dashboard
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 2. Install dependencies
+```bash
+npm install
 ```
+
+### 3. Run development server
+```bash
+npm run dev
+```
+
+### 4. Build for production
+```bash
+npm run build
+```
+
+## 🏗 Project Structure
+
+```text
+src/
+├── components/     # High-level UI and Layout components
+│   ├── cards/      # Metric and specialized cards
+│   └── layout/     # Sidebar, TopBar, and DashboardLayout
+├── pages/          # All dashboard views (Overview, Login, etc.)
+├── assets/         # Static resources (images, svgs)
+├── routes.tsx      # Application routing logic
+└── main.tsx        # App entry point with Global Styles
+```
+
+## 📜 License
+
+Created by **Digidaw Tech**. Internal use only.
+
+---
+*Built with ⚡️ and Brutalism.*
